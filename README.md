@@ -1,8 +1,9 @@
 # WordPress Security Toolkit
 
-A lightweight, modular WordPress security hardening plugin. Version 1.0.0.
+A lightweight, modular WordPress security hardening plugin. Version 1.0.1.
 
 ## Features
+- Full-width responsive admin dashboard with metric cards and accessible module switches.
 - Configurable login throttling and temporary login blocks (not a network firewall).
 - Disable XML-RPC methods, restrict anonymous core REST user endpoints and numeric author redirects.
 - Remove generator version output; disable built-in file editors.

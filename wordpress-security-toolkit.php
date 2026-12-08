@@ -2,7 +2,7 @@
 /**
  * Plugin Name: WordPress Security Toolkit
  * Description: Login throttling, security hardening and local security activity logging.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Requires at least: 6.4
  * Requires PHP: 7.4
  * License: GPL-2.0-or-later
