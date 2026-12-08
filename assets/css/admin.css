@@ -1,0 +1,9 @@
+.wst { max-width: 1050px; }
+.wst h1 { background: #172337; color: #fff; padding: 22px; border-radius: 8px; }
+.wst h1 small { font-size: 13px; font-weight: normal; }
+.wst section { background: #fff; border: 1px solid #dcdcde; padding: 20px; margin: 16px 0; border-radius: 8px; }
+.wst-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.wst-number { font-size: 36px; color: #2271b1; line-height: 1.4; }
+.wst-setting { display: block; padding: 12px 0; border-bottom: 1px solid #eee; }
+.wst input[type=number] { width: 75px; }
+@media (max-width: 600px) { .wst-grid { grid-template-columns: 1fr; gap: 0; } }
